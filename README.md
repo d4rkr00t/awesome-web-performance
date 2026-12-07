@@ -188,6 +188,7 @@ TBD
 - [ImageOptim CLI](https://github.com/JamieMason/ImageOptim-CLI) — Make optimisation of images part of your automated build process.
 - [ImageOptim](https://imageoptim.com/mac) — ImageOptim optimizes images without losing quality or any metadata.
 - [SVGO](https://github.com/svg/svgo) — Node.js tool for optimizing SVG files.
+- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) — Compress an image batch at a set quality or toward a size target, with a maximum dimension for web assets.
 
 ### Resources
 
