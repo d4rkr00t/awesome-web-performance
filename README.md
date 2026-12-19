@@ -188,6 +188,7 @@ TBD
 - [ImageOptim CLI](https://github.com/JamieMason/ImageOptim-CLI) — Make optimisation of images part of your automated build process.
 - [ImageOptim](https://imageoptim.com/mac) — ImageOptim optimizes images without losing quality or any metadata.
 - [SVGO](https://github.com/svg/svgo) — Node.js tool for optimizing SVG files.
+- [Go WebP](https://gowebp.io/) — Browser-local batch WebP/AVIF converter and compressor using libwebp WASM (SIMD + Safari fallback), zero server uploads.
 
 ### Resources
 
