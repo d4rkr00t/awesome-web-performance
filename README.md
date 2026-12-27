@@ -60,6 +60,7 @@ A list of Web Performance Optimization techniques, tools and resources.
   - [Object Structure in JavaScript Engines](https://blog.frontend-almanac.com/js-object-structure) – JavaScript, V8, Object Structure, Memory Management, Chrome
   - [Optimizing Javascript for fun and for profit](https://romgrk.com/posts/optimizing-javascript) – JavaScript, Optimization, Micro-Optimization
 - 2026
+  - [gzip vs Brotli: what the difference is worth, and why a third of public sites still send nothing](https://vuetelemetry.com/articles/gzip-vs-brotli-compression) — Compression, Brotli, gzip, Content-Encoding. Measures 336 public sites: 107 of the 291 that answered send their homepage uncompressed.
   - [Dictionary Compression is finally here, and it's ridiculously good](https://httptoolkit.com/blog/dictionary-compression-performance-zstd-brotli/) – Compression, Compression Dictionary, Delta Compression, ZSTD, Compression Dictionary Transport
   - [Container Timing: measuring web components performance](https://blogs.igalia.com/dape/2026/02/10/container-timing-measuring-web-components-performance/) – PerformanceObserver, visual completeness, rendering, observability
   - [The implementation of Container Timing: aggregating paints in Blink](https://blogs.igalia.com/dape/2026/03/26/the-implementation-of-container-timing-aggregating-paints-in-blink/) – Blink, Browser Internals, Igalia.
